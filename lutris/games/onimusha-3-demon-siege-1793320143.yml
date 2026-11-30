@@ -4,4 +4,6 @@ pcsx2:
   nogui: false
 system:
   gamescope: true
+  gamescope_game_res: 3440x1440
+  gamescope_output_res: 3440x1440
   gamescope_window_mode: -f

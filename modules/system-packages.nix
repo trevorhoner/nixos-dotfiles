@@ -2,8 +2,6 @@
 
 {
 
-  hardware.xpadneo.enable = true;
-
   programs = {
     thunar = {
       enable = true;
@@ -48,7 +46,6 @@
     xclip
     maim
     bluez
-    fuseiso
     gtk-engine-murrine
     xscreensaver
     brave

@@ -1,14 +1,17 @@
 {
   description = "Multi-host NixOS for multiple machines";
     
-    inputs.nur.url = "github:nix-community/NUR";
-
     inputs = {
-    	nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    	nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
       nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
 
       mangowm = {
         url = "github:mangowm/mango";
+        inputs.nixpkgs.follows = "nixpkgs-unstable";
+      };
+      
+      nur = {
+        url = "github:nix-community/NUR";
         inputs.nixpkgs.follows = "nixpkgs-unstable";
       };
 
@@ -28,7 +31,7 @@
       };
 
 	    home-manager = {
-	      url = "github:nix-community/home-manager/release-26.05";
+	      url = "github:nix-community/home-manager/release-26.11";
 	      inputs.nixpkgs.follows = "nixpkgs";
 	    };
 
