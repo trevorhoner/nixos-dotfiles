@@ -36,7 +36,7 @@ in
       "lutris/coverart".source      = lutris  "coverart";
     };
 
-    home.stateVersion = "26.05";
+    home.stateVersion = "26.11";
 
     qt = {
       enable = true;
