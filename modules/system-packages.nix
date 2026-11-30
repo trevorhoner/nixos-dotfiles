@@ -46,7 +46,6 @@
     xclip
     maim
     bluez
-    gtk-engine-murrine
     xscreensaver
     brave
     usbutils
