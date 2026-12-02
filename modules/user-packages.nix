@@ -8,13 +8,15 @@
     theme = {
       #name = "Nightfox-Dark";
       #package = pkgs.nightfox-gtk-theme;
-      name = "Tokyonight-Dark";
-      package = pkgs.tokyonight-gtk-theme;
+      name = "Sweet-Dark-v40";
+      package = pkgs.sweet;
     };
 
     iconTheme = {
-      name = "Faba-Dark";
-      package = pkgs.faba-icon-theme;
+      #name = "candy-icons";
+      #package = pkgs.candy-icons;
+      name = "kora";
+      package = pkgs.kora-icon-theme;
     };
 
     cursorTheme = {

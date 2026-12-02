@@ -1,5 +1,5 @@
 game:
-  exe: /home/trevor/Games/Windows/AvP Extinction PC/avpe.exe
-  working_dir: /home/trevor/Games/Windows/AvP Extinction PC
+  exe: /home/trevor/Games/Lutris/aliens-vs-predator-extinction-pc/avpe.exe
+  working_dir: /home/trevor/Games/Lutris/aliens-vs-predator-extinction-pc
 wine:
   version: system
