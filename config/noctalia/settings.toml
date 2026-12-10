@@ -100,7 +100,7 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
     box_height = 70.0
     box_width = 400.0
-    cx = 960.00006103515625
+    cx = 960.0001220703125
     cy = 703.0
     output = "DP-3"
     placement_height = 1080.0

@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 
 {
 
@@ -18,6 +18,23 @@
   };
 
   programs.amnezia-vpn.enable = true;
+
+  imports = [inputs.multiverse.nixosModules.default];
+  multiverse.enable = true;
+  multiverse.pins = {
+    #onlyoffice-desktopeditors = "9.7.0";
+  };
+
+  nixpkgs.overlays = [
+    (final: prev: {
+      transmission_4 = prev.transmission_4.overrideAttrs (old: {
+        doCheck = false;
+        postPatch = (old.postPatch or "") + ''
+          sed -i '1i #include <QFile>' qt/DetailsDialog.cc
+        '';
+      });
+    })
+  ];
 
   environment.systemPackages = with pkgs; [
     wireguard-tools

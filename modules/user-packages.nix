@@ -28,6 +28,8 @@
   };
 
   home.packages = with pkgs; [
+    libreoffice
+    transmission_4-qt
     udiskie
     foliate
   	neovim
@@ -45,7 +47,6 @@
     btop
     grim
     slurp
-    transmission_4-qt
     qt6Packages.qt6ct
     libsForQt5.qt5ct
     papirus-icon-theme
@@ -58,7 +59,6 @@
     wineWow64Packages.stableFull
     winetricks
     mono
-    onlyoffice-desktopeditors
     grub2
     os-prober
     unzip

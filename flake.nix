@@ -20,6 +20,11 @@
         inputs.nixpkgs.follows = "nixpkgs-unstable";
       };
 
+      multiverse = {
+        url = "github:fzakaria/nixpkgs-multiverse";
+        inputs.nixpkgs.follows = "nixpkgs-unstable";
+      };
+
       noctalia = {
         url = "github:noctalia-dev/noctalia";
         inputs.nixpkgs.follows = "nixpkgs-unstable";
