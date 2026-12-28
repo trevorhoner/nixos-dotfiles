@@ -4,7 +4,7 @@ config_version = 20
 background_opacity = 0.0
 capsule = true
 capsule_fill = "surface"
-capsule_opacity = 0.43999999016523361
+capsule_opacity = 0.4399999901652336
 capsule_radius = 8
 center = []
 end = [
@@ -100,17 +100,17 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
     box_height = 70.0
     box_width = 400.0
-    cx = 960.0001220703125
-    cy = 703.0
+    cx = 1720.0001220703125
+    cy = 937.3333740234375
     output = "DP-3"
-    placement_height = 1080.0
-    placement_width = 1920.0
+    placement_height = 1440.0
+    placement_width = 3440.0
     rotation = 0.0
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
         background_color = "surface_container"
-        background_opacity = 0.83999999999999997
+        background_opacity = 0.84
         background_radius = 12.0
         center_password_text = false
         input_opacity = 1.0
@@ -216,11 +216,11 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 160.0
     box_width = 448.0
-    cx = 928.0
-    cy = 492.0
+    cx = 1662.6666259765625
+    cy = 656.0
     output = "DP-3"
-    placement_height = 1080.0
-    placement_width = 1920.0
+    placement_height = 1440.0
+    placement_width = 3440.0
     rotation = 0.0
     type = "clock"
 
